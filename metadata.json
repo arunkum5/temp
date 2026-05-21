@@ -1,0 +1,6 @@
+{
+  "name": "Edison Amp Logo Designer",
+  "description": "An interactive vector logo designer and exporter with a custom lightbulb embedded inside the letter O, crafted for a lights and fans company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
